@@ -1,7 +1,8 @@
-import function Header() {
+import Header from './Header';
+function Header() {
   return (
     <header>
-      <h1>My App</h1>
+      <h1>Welcome to My Website</h1>
     </header>
   );
 }
